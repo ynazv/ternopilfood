@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Кафе та ресторани Тернополя</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Ternopil Food</div>
+
+        <div class="burger" onclick="toggleMenu()">☰</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Головна</a></li>
+            <li><a href="#coffee">Кав’ярні</a></li>
+            <li><a href="#restaurants">Ресторани</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div id="home" class="header-image">
+    <img src="шапка1.jpg" class="header-img">
+    <div class="header-title">Кафе та ресторани Тернополя</div>
+</div>
+
+<div id="coffee" class="container">
+
+    <h2 style="text-align:center;">☕ Затишні кав’ярні</h2>
+
+    <div class="column">
+        <img src="карма.jpg" class="col-img">
+        <h3>Карма Кава</h3>
+        <p>Одна з найпопулярніших кав’ярень Тернополя зі стильним інтер’єром і смачною кавою.
+        Адреса: вул.Гетьмана Сагайдачного, 16</p>
+    </div> 
+
+    <div class="column">
+        <img src="файна.jpg" class="col-img">
+        <h3>Файна кава</h3>
+        <p>Ідеальне місце для десертів, кави та зустрічей з подругами. Адреса: вул.Громницького, 6</p>
+    </div>
+
+    <div class="column">
+        <img src="муркіт.jpg" class="col-img">
+        <h3>Муркіт</h3>
+        <p>Котейня "Муркіт" - це затишний простір-антистрес у Тернополі для відпочинку у товаристві котиків за філіжанкою кави та авторських напоїв зі смаколиками. Адреса: вул.Руська, 3 </p>
+    </div>
+
+    <div class="column">
+        <img src="культура.jpg" class="col-img">
+        <h3>Культура</h3>
+        <p>Кав'ярня третьої хвилі, прибуток йде на благодійність. Адреса: вул.Богдана Хмельницького, 9а</p>
+    </div>
+
+    <div class="column">
+        <img src="Скаварідка.jpg" class="col-img">
+        <h3>Скаварідка</h3>
+        <p>У Скаварідка завжди панує атмосфера гостинності та тепла. Тут ви зможете відпочити від міської метушні, насолодитися вишуканим смаком кави та приємною музикою. Адреса: вул.Валова, 1 </p>
+    </div>
+
+</div>
+
+
+<div id="restaurants" class="container">
+
+    <h2 style="text-align:center;"> Ресторани</h2>
+
+    <div class="column">
+        <img src="небо.jpg" class="col-img">
+        <h3>Na Nebi</h3>
+        <p>Стильний заклад з чудовою атмосферою, в якому можна провести приємний вечір або відсвяткувати визначну подію. Адреса: вул.Олени Кульчицької, 2</p>
+    </div>
+
+    <div class="column">
+        <img src="пар.jpg" class="col-img">
+        <h3>Trattoria Parmigiano</h3>
+        <p>Італійський ресторан у серці Тернополя. Місія закладу — принести смаки Італії в місто, пропонуючи автентичні страви. Адреса: вул.Гетьмана Сагайдачного, 8</p>
+    </div>
+
+    <div class="column">
+        <img src="млин.jpg" class="col-img">
+        <h3>Старий млин</h3>
+        <p>Традиційна будівля млина, перероблена на ресторан, де зараз подають класичні страви української кухні. Адреса: Бродівська вулиця, 1а</p>
+    </div>
+
+    <div class="column">
+        <img src="гріє.jpg" class="col-img">
+        <h3>Гріє</h3>
+        <p>Сучасна українська кухня на дровах. Вогонь, аромат і тепло українських страв. Адреса: бульвар Тараса Шевченка, 27а</p>
+    </div>
+
+    <div class="column">
+        <img src="луніко.jpg" class="col-img">
+        <h3>Luniko</h3>
+        <p>Затишний, сімейний ресторан із дитячими кімнатами. Адреса: вул.Текстильна, 24г</p>
+    </div>
+
+</div>
+
+<div id="contacts" class="container">
+
+    <h2 style="text-align:center;">Контакти</h2>
+
+    <div class="column">
+        <p><b>Instagram:</b> @ternopil_food</p>
+        <p><b>Телефон:</b> +380968905233</p>
+    </div>
+
+</div>
+
+<script>
+function toggleMenu() {
+    document.querySelector(".nav-links").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
